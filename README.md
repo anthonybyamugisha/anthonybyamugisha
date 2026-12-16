@@ -1,13 +1,13 @@
-# 👋 Hi, I'm Anthony Byamugisha
+# Anthony Byamugisha
 
 ```python
 class AnthonyByamugisha:
 
     def __init__(self):
         self.name = "Anthony Byamugisha"
-        self.role = "🔐 Cybersecurity Enthusiast | Data Analyst"
-        self.education = "🎓 BSc Computer Science @ Makerere University (2024–2027)"
-        self.location = "🌍 Kampala, Uganda"
+        self.role = "Junior SOC Analyst | Cybersecurity | Data Analytics"
+        self.education = "BSc Computer Science @ Makerere University (2024-2027)"
+        self.location = "Kampala, Uganda"
 
         self.focus = [
             "Cybersecurity",
@@ -17,58 +17,67 @@ class AnthonyByamugisha:
             "Network Security",
         ]
 
-    # 🚀 Current Journey
+    # Current Journey
     def currently_learning(self):
         return [
             "CompTIA Security+ (SY0-701)",
             "Security Information & Event Management (SIEM)",
             "Threat Hunting",
             "Digital Forensics",
-            "Applied AI for Cybersecurity"
+            "Applied AI for Cybersecurity",
+            "Cryptology and Coding Theory",
+            "Active Directory"
         ]
 
-    # 💡 Core Strengths
+    # Core Strengths
     def strengths(self):
         return [
             "Security Analysis",
             "Threat Investigation",
             "Analytical Problem Solving",
-            "Quick Learner",
-            "Cross-functional Collaboration",
-            "Data-driven Decision Making"
             "Data Analysis",
+            "Data-driven Decision Making",
+            "Quick Learner",
+            "Team Player",
+            "Cross-functional Collaboration",
+            "Power BI",
+            "Power Automate"
         ]
 
-    # 🛠️ Technical Stack
+    # Technical Stack
     def tech_stack(self):
         return {
             "Programming Languages": [
                 "Python",
-                "SQL",
+                "SQL"
             ],
-            "💻 Operating Systems": [
-                "Linux [Parrot OS]",
+            "Operating Systems": [
+                "Linux",
                 "Windows"
             ],
-            "🔐 Cybersecurity": [
+            "Cybersecurity": [
                 "SIEM",
                 "Network Security",
                 "Threat Detection",
                 "Incident Response"
             ],
-            "🗄️ Databases": [
+            "Databases": [
                 "MySQL"
             ],
-            "📊 Data & BI": [
+            "Data & BI": [
                 "Power BI",
                 "Microsoft Excel",
                 "Pandas",
                 "NumPy"
             ],
-            "🌐 Frameworks": [
+            "Frameworks": [
                 "Django"
             ],
-            "🛠️ Tools": [
+            "Cloud": [
+                "AWS",
+                "Azure"
+            ],
+            "Tools": [
                 "Microsoft Power Automate",
                 "Git",
                 "GitHub",
@@ -76,57 +85,21 @@ class AnthonyByamugisha:
             ]
         }
 
-    # 📂 Featured Projects
+    # Featured Projects
     def projects(self):
         return {
+            "SIEM Home Lab":
+                "Wazuh SIEM home lab with the indexer on AWS and an agent running locally, used for log monitoring and threat detection practice.",
+
+            "System Vulnerability Tracker":
+                "Power BI dashboards for high-level vulnerability monitoring, using status categories, severity levels, cards, charts, slicers and tables without exposing confidential records.",
+
             "AutoInsight":
-                "Business Intelligence platform for automated analytics, reporting, and data quality insights.",
+                "Business Intelligence platform for automated analytics, reporting and data quality insights.",
 
             "Banking Power BI Dashboards":
-                "Interactive Power BI dashboards for executive reporting, CIB/RIB analytics, and channel performance.",
+                "Interactive Power BI dashboards for executive reporting, CIB/RIB analytics and channel performance."
         }
 
 
 me = AnthonyByamugisha()
-```
-
----
-
-## 🔗 Connect With Me
-
-- 💼 **LinkedIn:** [Anthony Byamugisha](https://www.linkedin.com/in/anthonybyamugisha)
-- 🐙 **GitHub:** [anthonybyamugisha](https://github.com/anthonybyamugisha)
-- 📧 **Email:** [byamugishanthony@gmail.com](mailto:byamugishanthony@gmail.com)
-
----
-
-## 🛠️ Languages & Tools
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="40" height="40" alt="Windows"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="40" height="40" alt="Django"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code"/>
-</p>
-
----
-
-## 🎯 Current Interests
-
-- 🔐 Security Operations Center (SOC)
-- 🛡️ Threat Detection & Incident Response
-- 📊 SIEM & Log Analysis
-- 🌐 Network & Cloud Security
-- 🐧 Linux System Administration
-- 🤖 AI for Cybersecurity
-
----
-
-⭐ **Passionate about securing digital systems, uncovering actionable insights from data, and continuously learning to solve real-world cybersecurity challenges.**
